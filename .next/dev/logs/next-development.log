@@ -1,0 +1,10 @@
+[00:00:01.766] Server  LOG     > [PWA] PWA support is disabled
+[00:00:01.766] Server  LOG     > [PWA] PWA support is disabled
+[00:00:02.074] Server  LOG     ✓ Ready in 1841ms
+[00:00:16.221] Server  WARN    ⚠ Unsupported metadata themeColor is configured in metadata export in /login. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:00:16.222] Server  WARN    ⚠ Unsupported metadata themeColor is configured in metadata export in /login. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:00:16.726] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:17.011] Server  WARN    ⚠ Unsupported metadata themeColor is configured in metadata export in /_not-found. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
