@@ -1,0 +1,3 @@
+{
+  "/api/admin/generate-sessions/route": "app/api/admin/generate-sessions/route.js"
+}

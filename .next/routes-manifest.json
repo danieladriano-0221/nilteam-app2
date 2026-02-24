@@ -1,0 +1,182 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/agenda",
+      "regex": "^/agenda(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/agenda(?:/)?$"
+    },
+    {
+      "page": "/api/admin/attendance/manual",
+      "regex": "^/api/admin/attendance/manual(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/attendance/manual(?:/)?$"
+    },
+    {
+      "page": "/api/admin/generate-sessions",
+      "regex": "^/api/admin/generate\\-sessions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/generate\\-sessions(?:/)?$"
+    },
+    {
+      "page": "/api/admin/payments/approve",
+      "regex": "^/api/admin/payments/approve(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/payments/approve(?:/)?$"
+    },
+    {
+      "page": "/api/bookings/cancel",
+      "regex": "^/api/bookings/cancel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/bookings/cancel(?:/)?$"
+    },
+    {
+      "page": "/api/bookings/checkin",
+      "regex": "^/api/bookings/checkin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/bookings/checkin(?:/)?$"
+    },
+    {
+      "page": "/api/bookings/reserve",
+      "regex": "^/api/bookings/reserve(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/bookings/reserve(?:/)?$"
+    },
+    {
+      "page": "/api/payments/create",
+      "regex": "^/api/payments/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/payments/create(?:/)?$"
+    },
+    {
+      "page": "/api/reports/frequency",
+      "regex": "^/api/reports/frequency(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/reports/frequency(?:/)?$"
+    },
+    {
+      "page": "/checkin",
+      "regex": "^/checkin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/checkin(?:/)?$"
+    },
+    {
+      "page": "/coach",
+      "regex": "^/coach(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coach(?:/)?$"
+    },
+    {
+      "page": "/coach/aluno",
+      "regex": "^/coach/aluno(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coach/aluno(?:/)?$"
+    },
+    {
+      "page": "/coach/qr",
+      "regex": "^/coach/qr(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coach/qr(?:/)?$"
+    },
+    {
+      "page": "/coach/sessao",
+      "regex": "^/coach/sessao(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coach/sessao(?:/)?$"
+    },
+    {
+      "page": "/coach/sessoes",
+      "regex": "^/coach/sessoes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coach/sessoes(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/home",
+      "regex": "^/home(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/mensalidade",
+      "regex": "^/mensalidade(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/mensalidade(?:/)?$"
+    },
+    {
+      "page": "/minhas-reservas",
+      "regex": "^/minhas\\-reservas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/minhas\\-reservas(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

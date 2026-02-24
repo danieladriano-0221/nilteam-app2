@@ -1,0 +1,3 @@
+{
+  "/api/bookings/reserve/route": "app/api/bookings/reserve/route.js"
+}
