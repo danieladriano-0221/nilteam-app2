@@ -11,18 +11,18 @@
   "dependencies": {
     "@supabase/auth-helpers-nextjs": "^0.10.0",
     "@supabase/supabase-js": "^2.48.0",
-    "@zxing/browser": "^0.1.4",
+    "@zxing/browser": "^0.1.5",
     "date-fns": "^3.6.0",
-    "qrcode": "^1.5.4",
     "next": "latest",
+    "qrcode": "^1.5.4",
     "react": "latest",
     "react-dom": "latest"
   },
   "devDependencies": {
     "@types/node": "latest",
+    "@types/qrcode": "^1.5.5",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "@types/qrcode": "^1.5.5",
     "autoprefixer": "^10.4.20",
     "eslint": "latest",
     "eslint-config-next": "latest",
