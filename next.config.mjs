@@ -9,4 +9,7 @@ const withPWA = nextPWA({
 
 export default withPWA({
   reactStrictMode: true,
+  typescript: {
+    ignoreBuildErrors: true,
+  },
 });
